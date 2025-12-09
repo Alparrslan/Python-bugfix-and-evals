@@ -1,35 +1,41 @@
-# python-bugfix-and-evals
+# Python Bugfix & Evals: Financial Utilities
 
-Senior-level Python utilities showcasing:
+Senior-level Python utilities demonstrating defensive programming, strict input validation,
+edge-case handling, and high-signal unit tests.
 
-- Defensive programming & validation
-- Edge-case driven design
-- Clear domain boundaries
-- Finance-flavored correctness examples
-- High-signal unit tests (pytest)
+## 🎯 Purpose
 
-This mini-repo is designed to mirror real AI coding-evaluation tasks:
-**detect issues, fix them, and explain why**.
+This repository mirrors real-world **AI Coding & Evaluation** tasks.
+The focus is not just implementation, but also:
 
-## Highlights
+- **Explicit assumptions:** clearly documented function contracts.
+- **Defensive design:** safe behavior for empty inputs and boundary windows.
+- **Correctness:** proven via targeted `pytest` suites.
+- **Maintainability:** clean module boundaries and readable code.
 
-- Rolling statistics with safe padding
-- Return calculations with strict input validation
-- Event window builder for event-study style analysis
-- Data cleaning helpers with explicit contracts
+## 🛠 Features
 
-## Quickstart
+### 1. Robust Rolling Statistics
+- Rolling mean with predictable `None` padding until the window is full.
+- O(n) implementation with constant-memory updates.
+- Explicit validation for invalid window sizes.
+
+### 2. Return Calculations
+- Simple and log return utilities with strict positive-price checks.
+- Clear failure modes through custom validation errors.
+
+### 3. Event Window Builder
+- Event-study style window construction with a strict vs. forgiving mode.
+- Boundary-safe indexing to support clean downstream analysis.
+
+## 🧪 Quality Standards
+
+- **Testing:** unit tests with edge-case coverage using `pytest`.
+- **Typing:** Python 3.10+ type hints across public functions.
+- **Docs:** concise docstrings with explicit contracts.
+
+## 🚀 Quickstart
 
 ```bash
 pip install -e .[dev]
 pytest -q
-```
-
-## Why this is relevant for AI training
-
-The focus is not only on writing code, but on:
-
-- making assumptions explicit,
-- validating inputs,
-- handling edge cases safely,
-- and proving correctness with tests.
