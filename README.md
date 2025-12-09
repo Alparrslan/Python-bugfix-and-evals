@@ -1,6 +1,6 @@
 # Python Bugfix & Evals: Financial Utilities
 
-Senior-level Python utilities demonstrating defensive programming, strict input validation,
+Production-grade Python utilities showcasing defensive programming, strict input validation,
 edge-case handling, and high-signal unit tests.
 
 ## 🎯 Purpose
